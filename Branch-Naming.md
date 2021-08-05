@@ -1,3 +1,3 @@
-master
-develop
-feature/기능요약
+master  
+develop  
+feature/기능요약  
